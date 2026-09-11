@@ -25,3 +25,5 @@ def exp_2(a, b):
 
 for l in test_list:
     print(exp_1(l[0], l[1]), exp_2(l[0], l[1]))
+
+    
