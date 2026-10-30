@@ -1,3 +1,6 @@
-records = [[1, 2], [2], [3]]
-copy = records[::2]
-copy = [[1, 2], [3]]
+def testfunc():
+    a_dict = {1:2, 3:4}
+    return a_dict
+
+b_dict = testfunc()
+print(b_dict)
