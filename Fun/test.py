@@ -1,9 +1,10 @@
-a_str = [[1, 2, 3, 4], ["a", "b", "c", "d"], ["e", "f", "g", "h"]]
-storage = [i[0] for i in a_str]
+a_str = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+b_dict = {
+    "A": 1,
+    "B": 2,
+    "C": 3,
+    "D": 4
+}
 
-#print(storage)
+print(b_dict.get("A"))
 
-for i in range(len(a_str)-1, -1, -1):
-    a_str[i][0] = storage[-(i-1)]
-
-print(a_str)
